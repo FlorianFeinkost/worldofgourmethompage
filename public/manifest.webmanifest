@@ -1,0 +1,16 @@
+{
+  "name": "World of Gourmet",
+  "short_name": "World of Gourmet",
+  "description": "Feinkost, Wurstwaren, Käse, Fertiggerichte und Vorratsprodukte online entdecken.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080806",
+  "theme_color": "#080806",
+  "icons": [
+    {
+      "src": "/images/brand/logo%20worldofgourmet2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+
+> world-of-gourmet@0.1.0 dev:local
+> next dev -H 127.0.0.1 -p 3000
+
+  ▲ Next.js 14.2.23
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1686ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.5s (581 modules)
+ GET / 200 in 2781ms
+ GET / 200 in 59ms
+ ✓ Compiled /regional in 431ms (583 modules)
+ ✓ Compiled /kategorien/[slug] in 426ms (591 modules)
+ ✓ Compiled in 197ms (279 modules)
+ ✓ Compiled /rezepte-und-wissen in 397ms (595 modules)
+ ✓ Compiled in 643ms (595 modules)
+ ✓ Compiled in 162ms (279 modules)
+ ✓ Compiled in 489ms (595 modules)
+ ✓ Compiled in 423ms (595 modules)
+ ✓ Compiled in 196ms (279 modules)
+ ○ Compiling /_error ...
+ GET / 500 in 25ms
+ ✓ Compiled /_not-found in 796ms (816 modules)
+ GET / 500 in 119ms
+ ✓ Compiled in 396ms (830 modules)
+ GET / 200 in 136ms
+ GET / 200 in 50ms
+ ○ Compiling /warum ...
+ ✓ Compiled /warum in 599ms (826 modules)
+ ✓ Compiled /rechtliches in 397ms (843 modules)
+ GET /rechtliches/ 500 in 10ms
+ ✓ Compiled /_not-found in 445ms (829 modules)
+ GET /rechtliches/ 200 in 199ms
+ ✓ Compiled in 151ms (468 modules)
+ ✓ Compiled in 334ms (815 modules)
+ ✓ Compiled in 358ms (829 modules)
+ ✓ Compiled in 401ms (827 modules)
+ ✓ Compiled in 285ms (827 modules)
+ ✓ Compiled in 261ms (827 modules)
+ ✓ Compiled in 168ms (468 modules)
+ ✓ Compiled / in 349ms (375 modules)
+ ✓ Compiled /regional/plz-check in 310ms (836 modules)
+ ✓ Compiled /regional/kontakt in 179ms (835 modules)
+ GET /regional/kontakt/ 200 in 305ms
+ GET /regional/plz-check/ 200 in 80ms
+ GET / 200 in 55ms
+ ✓ Compiled /faq in 386ms (845 modules)
+ ✓ Compiled in 196ms (472 modules)
+ ✓ Compiled /regional in 116ms (375 modules)
+ ✓ Compiled /rechtliches/[slug] in 351ms (837 modules)
+ ✓ Compiled in 516ms (835 modules)
+ ✓ Compiled in 509ms (834 modules)
+ ✓ Compiled in 314ms (834 modules)
+ ✓ Compiled in 249ms (834 modules)
+ ✓ Compiled in 167ms (472 modules)
+ ✓ Compiled in 138ms (472 modules)
+ GET /rechtliches/widerrufsrecht/ 500 in 10ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 522ms (822 modules)
+ GET /rechtliches/widerrufsrecht/ 200 in 53ms
+ ✓ Compiled in 325ms (836 modules)
+ ✓ Compiled in 248ms (836 modules)
+ ✓ Compiled in 394ms (826 modules)
+ ✓ Compiled /regional in 426ms (828 modules)
+ GET /faq/ 200 in 551ms
+ GET / 200 in 575ms
+ GET /regional/ 404 in 618ms

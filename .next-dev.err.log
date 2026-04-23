@@ -1,0 +1,58 @@
+ ⨯ ./components/hero-section.tsx
+Error: Failed to read source code from C:\Users\lager\Documents\WORDOFGOURMETWEBSITE\worldofgourmet\components\hero-section.tsx
+
+Caused by:
+    Das System kann die angegebene Datei nicht finden. (os error 2)
+
+Import trace for requested module:
+./components/hero-section.tsx
+./app/page.tsx
+ ⨯ ./components/hero-section.tsx
+Error: Failed to read source code from C:\Users\lager\Documents\WORDOFGOURMETWEBSITE\worldofgourmet\components\hero-section.tsx
+
+Caused by:
+    Das System kann die angegebene Datei nicht finden. (os error 2)
+
+Import trace for requested module:
+./components/hero-section.tsx
+./app/page.tsx
+ ⨯ ./components/hero-section.tsx
+Error: Failed to read source code from C:\Users\lager\Documents\WORDOFGOURMETWEBSITE\worldofgourmet\components\hero-section.tsx
+
+Caused by:
+    Das System kann die angegebene Datei nicht finden. (os error 2)
+
+Import trace for requested module:
+./components/hero-section.tsx
+./app/page.tsx
+ ⨯ Error: Failed prop type: The prop `href` expects a `string` or `object` in `<Link>`, but got `undefined` instead.
+    at Array.forEach (<anonymous>)
+digest: "526117224"
+ ⨯ ./lib/legal-links.ts
+Error: Failed to read source code from C:\Users\lager\Documents\WORDOFGOURMETWEBSITE\worldofgourmet\lib\legal-links.ts
+
+Caused by:
+    Das System kann die angegebene Datei nicht finden. (os error 2)
+
+Import trace for requested module:
+./lib/legal-links.ts
+./app/rechtliches/page.tsx
+ ⨯ ./app/faq/page.tsx
+Error: 
+  [31mx[0m Expression expected
+    ,-[[36;1;4mC:\Users\lager\Documents\WORDOFGOURMETWEBSITE\worldofgourmet\app\faq\page.tsx[0m:40:1]
+ [2m40[0m |         links: [{ href: "/regional", label: "Gekühlte Lieferung" }]
+ [2m41[0m |       }
+ [2m42[0m |     ]
+ [2m43[0m |   },
+    : [31;1m  ^[0m
+ [2m44[0m |   {
+ [2m45[0m |     title: "Brotzeit",
+ [2m46[0m |     intro: "Fragen zu einfacher Auswahl, passenden Kombinationen und Mengen für zuhause oder kleine Runden.",
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/faq/page.tsx

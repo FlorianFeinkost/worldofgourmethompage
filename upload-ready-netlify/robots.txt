@@ -1,0 +1,27 @@
+User-Agent: *
+Allow: /
+Disallow: /suche
+Disallow: /search
+Disallow: /konto
+Disallow: /warenkorb
+Disallow: /checkout
+Disallow: /login
+Disallow: /admin
+Disallow: /*?*filter=
+Disallow: /*?*filters=
+Disallow: /*?*sort=
+Disallow: /*?*order=
+Disallow: /*?*page=
+Disallow: /*?*p=
+Disallow: /*?*q=
+Disallow: /*?*s=
+Disallow: /*?*utm_
+Disallow: /*?*gclid=
+Disallow: /*?*fbclid=
+Disallow: /*?*msclkid=
+Disallow: /*?*session=
+Disallow: /*?*sid=
+Disallow: /*?*token=
+
+Host: https://worldofgourmet.de
+Sitemap: https://worldofgourmet.de/sitemap.xml

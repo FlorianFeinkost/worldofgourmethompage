@@ -1,0 +1,46 @@
+
+> world-of-gourmet@0.1.0 dev:local
+> next dev -H 127.0.0.1 -p 3000
+
+  ▲ Next.js 14.2.23
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1560ms
+ ○ Compiling / ...
+ ✓ Compiled / in 886ms (566 modules)
+ GET / 200 in 93ms
+ GET / 200 in 44ms
+ ✓ Compiled in 1114ms (280 modules)
+ ✓ Compiled in 125ms (280 modules)
+ ✓ Compiled / in 163ms (300 modules)
+ GET / 200 in 298ms
+ ✓ Compiled /fuer-die-brotzeit in 313ms (574 modules)
+ ✓ Compiled in 431ms (280 modules)
+ ✓ Compiled in 239ms (280 modules)
+ ✓ Compiled in 201ms (280 modules)
+ ✓ Compiled in 136ms (280 modules)
+ ✓ Compiled in 137ms (280 modules)
+ ✓ Compiled in 161ms (280 modules)
+ ✓ Compiled in 141ms (280 modules)
+ ✓ Compiled in 121ms (280 modules)
+ ✓ Compiled in 137ms (280 modules)
+ ✓ Compiled in 170ms (280 modules)
+ ✓ Compiled in 175ms (280 modules)
+ ✓ Compiled in 258ms (280 modules)
+ ✓ Compiled / in 245ms (300 modules)
+ GET / 200 in 388ms
+ GET / 200 in 73ms
+ ✓ Compiled /rezepte-und-wissen in 308ms (584 modules)
+ ✓ Compiled /rezepte-und-wissen/[slug] in 227ms (580 modules)
+ ✓ Compiled /kategorien/[slug] in 259ms (582 modules)
+ GET / 200 in 98ms
+  ▲ Next.js 14.2.23
+  - Local:        http://127.0.0.1:3000
+  - Network:      http://127.0.0.1:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 1600ms
